@@ -1,0 +1,25 @@
+body{
+    background-color: rgb(0, 255, 170);
+}
+
+.rotaciones{
+    transform: rotateX(25deg);
+    transform: rotateY(25deg);
+    transform: rotateZ(20deg);
+}
+
+.desplazamientos{
+transform: translateZ(56px);
+transform: translateX(67px);
+transform: translateY(10px);
+}
+
+.escalas{
+    transform: scaleX(1.2);
+    transform: scaleY(1.2);
+    transform: scaleZ(1.2);
+}
+
+.perspectiva{
+    transform: perspective(300px) rotateZ(140deg) rotateX(30deg) rotateY(3deg);
+}
